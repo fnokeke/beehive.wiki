@@ -2,7 +2,7 @@ Welcome to the rep wiki!
 
 This page contains the beehive API documentation for developers.
 
-
+---
 ### /enroll
 Endpoint to enroll a participant in an experiment 
 ```
