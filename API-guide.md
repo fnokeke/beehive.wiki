@@ -13,8 +13,25 @@ curl -i -X POST -H "Content-Type: application/json" -d '{"email": "xyz@yahoo.com
 ##### RESPONSE
 Response - returns HTTP 200 on success and json message on success or error on failure.
 ```
-SUCCESS - {"message": "Participant already enrolled"}  
-FAILURE - {"error": "Invalid experiment code"}
-
+SUCCESS : 200 
+{"message": "Participant already enrolled"}  
+FAILURE : 400 or 500
+{"error": "Invalid experiment code"}
 ```
 ---
+
+### /participant/register
+Endpoint to enroll a participant in an experiment. Request format is shown below.
+
+##### REQUEST
+```
+curl -i -X POST -H "Content-Type: application/json" -d '{"email": "mike@gmail.com"}' http://127.0.0.1:5000/participant/register
+```
+
+##### RESPONSE
+```
+SUCCESS : 200 
+{"message": "Participant already registered"}
+FAILURE : 400 or 500
+{"error": "email is required"}
+```
