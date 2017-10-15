@@ -21,7 +21,9 @@ FAILURE : 400 or 500
 ---
 
 ### /participant/register
-Endpoint to enroll a participant in an experiment. Request format is shown below.
+Endpoint to enroll a participant in an experiment. Request format is shown below. 
+* The parameter ``` email ``` is the email address of the participant.
+* The parameter ``` application ``` is the type of application. It can be either ``` swift or objc ```. This parameter is used to select the redirect url for the response.
 
 ##### REQUEST
 ```
