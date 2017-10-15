@@ -25,7 +25,8 @@ Endpoint to enroll a participant in an experiment. Request format is shown below
 
 ##### REQUEST
 ```
-curl -i -X POST -H "Content-Type: application/json" -d '{"email": "mike@gmail.com"}' http://127.0.0.1:5000/participant/register
+ curl -i -X POST -H "Content-Type: application/json" -d '{"email": "mike@gmail.com", "application":"swift"}' http://127.0.0.1:5000/participant/register
+
 ```
 
 ##### RESPONSE
