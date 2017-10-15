@@ -10,6 +10,9 @@ Endpoint to enroll a participant in an experiment. Request format is shown below
 ```
 curl -i -X POST -H "Content-Type: application/json" -d '{"email": "xyz@yahoo.com", "exp_code": "f34cc0"}' http://127.0.0.1:5000/enroll
 ```
+* The parameter ``` email ``` is the email address of the participant.
+* The parameter ``` exp_code ``` is the unique experiment code.
+
 ##### RESPONSE
 Response - returns HTTP 200 on success and json message on success or error on failure.
 ```
