@@ -17,3 +17,18 @@ Beehive uses Ohmage server to store participant data. Details about Ohmage integ
 
 * [Ohmage github](https://github.com/smalldatalab/omh-dsu)
 * [Ohmage homepage](http://smalldata.io/ohmage-omh-website/)
+
+
+---
+### Ohmage server response
+
+```
+{
+   "access_token": "cxbxx6ar-ax18-09xv-2x7f-35x7xxxxx91c",
+   "token_type": "bearer",
+   "refresh_token": "30xxx2v5-0360-4xx2-bxx5-532bxxxxx913",
+   "expires_in":12345,
+   "scope": “write_data_points”
+}
+```
+
