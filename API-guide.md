@@ -5,8 +5,8 @@ This page contains the beehive API documentation for developers.
 
 ---
 ### /google_login_participant
-Endpoint to register a new participant in an experiment using mobile app. Request format is shown below.
-URL: https://slm.smalldata.io/google_login_participant
+Endpoint to register a new participant in an experiment using mobile app.
+* URL: https://slm.smalldata.io/google_login_participant
 
 ---
 ### /enroll
