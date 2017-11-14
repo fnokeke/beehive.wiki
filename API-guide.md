@@ -2,7 +2,11 @@ Welcome to the rep wiki!
 
 This page contains the beehive API documentation for developers.
 
+---
+#### Beehive participant registration process
+The APIs required to complete the registration are described below.
 
+![Beehive Participation Registration](https://github.com/fnokeke/rep/blob/dev/rep/static/images/Beehive-register.png)
 ---
 ### /google_login_participant
 Endpoint to register a new participant in an experiment using mobile app.
