@@ -15,13 +15,14 @@ python manage.py db upgrade
 ### Deep links
 Deep linking are used to navigate between the web and applications. Deep links allow us to redirect to an app on a mobile device from a web page. Some examples are shown below.
 Deep linking for mobile apps
+
 #### for Android
-http://io.smalldatalab.android.pam
-http://io.smalldatalab.android.ohmage
+* http://io.smalldatalab.android.pam
+* http://io.smalldatalab.android.ohmage
 
 #### for iOS
-io.smalldatalab.pam://
-io.smalldatalab.ohmage://
+- io.smalldatalab.pam://
+- io.smalldatalab.ohmage://
 
 ---
 ### Ohmage server
