@@ -46,7 +46,7 @@ SUCCESS : returns http status code 200
 ```
 {
  "experiment": {"code": "9cca2a", 
-                "description": "When the night is dark and world is full of terror ", 
+                "description": "When the night is dark the experiment begins", 
                 "end_date": "2017-10-26 05:00:00", "title": "just do it", 
                 "label": "Rambo filming match", 
                 "created_date": "2017-10-01 19:06:47.992697", 
