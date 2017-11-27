@@ -41,9 +41,35 @@ curl -i -X POST -H "Content-Type: application/json" -d '{"email": "xyz@yahoo.com
 
 ##### RESPONSE
 Response - returns HTTP 200 on success and json message on success or error on failure.
-```
+
 SUCCESS : returns http status code 200 
-{"message": "Participant already enrolled"}  
+```
+{
+ "experiment": {"code": "9cca2a", 
+                "description": "When the night is dark and world is full of terror ", 
+                "end_date": "2017-10-26 05:00:00", "title": "just do it", 
+                "label": "Rambo filming match", 
+                "created_date": "2017-10-01 19:06:47.992697", 
+                "app_usage": false, 
+                "start_date": "2017-10-01 05:00:00", 
+                "screen_events": true
+                }, 
+ "protocols": [
+               {"end_date": "2017-10-07 00:00:00", 
+                "start_time": "12:00:00", 
+                "start_date": "2017-10-02 00:00:00", 
+                "frequency": "Daily", 
+                "end_time": "15:00:00", 
+                "created_date": "2017-10-01 19:06:47.998840", 
+                "id": 3, 
+                "exp_code": "9cca2a", 
+                "method": "Push Notification"
+               }
+              ]
+}
+```
+
 FAILURE : returns http status code 400 or 500
+```
 {"error": "Invalid experiment code"}
 ```
