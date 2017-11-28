@@ -5,12 +5,33 @@
 ```
 python manage.py runserver
 ```
+
+---
+### Getting started
+Below are a few important files you might want to look at.
+```
+* models.py - define database model. 
+* views.py  - file that contains methods to http handles requests.
+```
+
 ---
 ### Upgrading the database
+##### Update the database after making changes to the model
 ```
 python manage.py db migrate
 python manage.py db upgrade
 ```
+
+##### Target database is not up to date error
+```
+If a table already exists and you change or recreate its properties then you may see this error while running the  database migrate command. Follow the steps below to solve this problem.
+1. Delete the previous tables with the exact names.
+2. Remove migrations folder to delete the migration history.
+3. run db init to create new migrations folder 
+4. run db migrate 
+5. run db upgrade
+```
+
 ---
 ### Deep links
 Deep linking are used to navigate between the web and applications. Deep links allow us to redirect to an app on a mobile device from a web page. Some examples are shown below.
