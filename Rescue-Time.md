@@ -1,6 +1,8 @@
 # Developer guide for rescue time
 Rescue time API guide can be found [here](https://www.rescuetime.com/apidoc)
 
+Rescue time daily-summary-feed API guide can be found [here](https://www.rescuetime.com/apidoc#daily-summary-feed-reference)
+
 
 ## Daily Summary Feed API
 The base URL to reach this Daily Summary Feed API is:
