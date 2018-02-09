@@ -7,5 +7,6 @@ The base URL to reach this Daily Summary Feed API is:
 
 For connections with an API key: https://www.rescuetime.com/anapi/daily_summary_feed
 For Oauth2 connections: https://www.rescuetime.com/api/oauth/daily_summary_feed
+<br/>
 Required parameters
 key - [ Your API key ] OR access_token - [ the access token from the Oauth2 Connection ] 
