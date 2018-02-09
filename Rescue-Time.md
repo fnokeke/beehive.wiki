@@ -10,3 +10,8 @@ For Oauth2 connections: https://www.rescuetime.com/api/oauth/daily_summary_feed
 <br/>
 Required parameters
 key - [ Your API key ] OR access_token - [ the access token from the Oauth2 Connection ] 
+
+<hr/>
+## Example GET request
+
+` curl -i -X GET https://www.rescuetime.com/api/oauth/daily_summary_feed?access_token=246cXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX6k2e `
