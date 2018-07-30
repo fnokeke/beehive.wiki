@@ -1,4 +1,4 @@
-# Creating Surveys
+# Requirements
 * Every survey needs two components: a **_title_** and an **_element_**. 
 * Your survey must be a valid JSON object.
 * You can validate your survey [here](https://jsonlint.com/).
