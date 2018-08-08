@@ -97,7 +97,7 @@
 }
 ```
 
-### Two Different Surveys for When Enter/Exit Work
+### Two Different Surveys for Enter/Exit Work
 ```
 {
 	"title": "plan-meditate",
